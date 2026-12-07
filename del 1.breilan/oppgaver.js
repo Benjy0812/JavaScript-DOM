@@ -13,14 +13,18 @@
 //    element.classList.toggle("klasse")   slår en CSS-klasse av og på  (oppgave 11–12)
 //
 
-
 // ---------- Data ----------
 
 const navn = "BreiLAN";
 const info = "LAN på Breivang. Ta med PC, godt humør og soveposen.";
-const spill = ["Minecraft", "Rocket League", "Fortnite", "Mario Kart", "Among Us"];
+const spill = [
+  "Minecraft",
+  "Rocket League",
+  "Fortnite",
+  "Mario Kart",
+  "Among Us",
+];
 const lag = ["Nordlys Gaming", "Team Fløya", "Breivang Bears", "Tromsø Titans"];
-
 
 // =====================================================
 //  Grunnleggende
@@ -41,11 +45,8 @@ const lag = ["Nordlys Gaming", "Team Fløya", "Breivang Bears", "Tromsø Titans"
 //
 // Sjekk: Konsollen viser <p id="info">. Står det null, er id-en skrevet feil.
 
-const infoElement = document.getElementById("info")
-console.log(infoElement)
-
-
-
+const infoElement = document.getElementById("info");
+console.log(infoElement);
 
 // ---------- Oppgave 2: Endre tekst ----------
 // Byggekloss: element.textContent = "..."
@@ -68,11 +69,10 @@ console.log(infoElement)
 //
 // Sjekk: Overskriften viser «BreiLAN», og under står teksten om LAN-partyet.
 
-
+const tittel = document.getElementById("tittel");
 tittel.textContent = navn;
-const  infoElement= document.getElementById("info");
-infoElement.textContent = info;
 
+infoElement.textContent = info;
 
 // ---------- Oppgave 3: Endre utseende ----------
 // Byggekloss: element.style
@@ -85,7 +85,8 @@ infoElement.textContent = info;
 // a) Gi tittel en farge.
 // b) Gi infoElement en bakgrunnsfarge.
 
-
+tittel.style.color = "yellow";
+infoElement.style.background = "gray";
 
 // ---------- Oppgave 4: Reagere på et klikk ----------
 // Byggekloss: addEventListener("click", function () { ... })
@@ -102,19 +103,20 @@ infoElement.textContent = info;
 //
 // Sjekk: Konsollen viser «Du klikket på knappen!» ved hvert klikk.
 
-
 // ---------- Oppgave 5: Klikk som endrer siden ----------
 // Her setter du sammen oppgave 3 og 4.
 //
 // Oppgaver:
 // a) Legg til en linje inne i klikk-funksjonen fra oppgave 4 som gir
 //    tittel en ny farge.
-// Ekstra) Klarer du å lage en løsning som bytter farger hver gang du trykker på knappen? 
-// Tips: Lag en liste med farger og en som teller når du går til neste farge. 
+// Ekstra) Klarer du å lage en løsning som bytter farger hver gang du trykker på knappen?
+// Tips: Lag en liste med farger og en som teller når du går til neste farge.
 // Sjekk: Tittelen bytter farge når du klikker.
 
-
-
+const fargeKnapp = document.getElementById("fargeKnapp");
+fargeKnapp.addEventListener("click", () => {
+  console.log("Du klikket på knappen!");
+});
 
 // ---------- Oppgave 6: Telle klikk ----------
 // Nå skal vi se på en variabel som endres ved klikk.
@@ -132,7 +134,14 @@ infoElement.textContent = info;
 //
 // Sjekk: Tre klikk gir «3 har sagt at de kommer.»
 
+let tall = 1;
+const knapp = document.getElementById("kommerKnapp");
+const deltakere = document.getElementById("antallDeltakere");
 
+knapp.addEventListener("click", () => {
+  deltakere.textContent = tall;
+  tall++;
+});
 
 // ---------- Oppgave 7: Lese det brukeren skriver ----------
 // Byggekloss: felt.value
@@ -147,7 +156,18 @@ infoElement.textContent = info;
 // c) Vis «Velkommen til BreiLAN, Sara!» i hilsen, med navnet brukeren skrev.
 //    Hint: "Velkommen til BreiLAN, " + navnFelt.value + "!"
 
+const navnFelt = document.getElementById("navnFelt");
+const hilsKnapp = document.getElementById("hilsKnapp");
+const hilsen = document.getElementById("hilsen");
 
+hilsKnapp.addEventListener("click", () => {
+  console.log(navnFelt.value);
+  if (navnFelt.value === "") {
+    hilsen.textContent = "Skriv navnet ditt først.";
+  } else {
+    hilsen.textContent = "Velkommen til BreiLAN, " + navnFelt.value + "!";
+  }
+});
 
 // ---------- Oppgave 8: Sjekk det brukeren skriver ----------
 // Her bruker du if sammen med .value. "Value" henter inn verdien fra tekstfeltet
@@ -163,14 +183,12 @@ infoElement.textContent = info;
 // Endre klikk-funksjonen fra oppgave 7: er feltet tomt, skal hilsen
 // vise «Skriv navnet ditt først.»
 
-
-
 // ---------- Oppgave 9: Lage et nytt element ----------
 // Vi skal bruke:  document.createElement og appendChild
 // Elementet vises ikke på siden før du har brukt appendChild.
-// Child betyr at variabelen havner nederst på lista (DOM-treet). Vi lager med andre ord en ny PostIT lapp med createElement, skriver på lappen med 
-// li.textContent og legger det inn i arrayet med appendChild. 
-// 
+// Child betyr at variabelen havner nederst på lista (DOM-treet). Vi lager med andre ord en ny PostIT lapp med createElement, skriver på lappen med
+// li.textContent og legger det inn i arrayet med appendChild.
+//
 // Eksempel:
 // const li = document.createElement("li");
 // li.textContent = "Minecraft";
@@ -180,9 +198,6 @@ infoElement.textContent = info;
 // a) Finn id="spill" og lagre det i variabelen spillListe.
 // b) Legg til «Minecraft» i lista, som i eksempelet.
 // c) Legg til «Rocket League» på samme måte.
-
-
-
 
 // ---------- Oppgave 10: Lister med en løkke ----------
 // Her setter du sammen oppgave 9 og for-løkken. Løkka lager ett <li> per spill.
@@ -200,5 +215,3 @@ infoElement.textContent = info;
 // c) Vis «4 lag er påmeldt» i id="antallLag". Bruk lag.length.
 //
 // Sjekk: Siden viser fem spill, fire lag og «4 lag er påmeldt».
-
-
