@@ -5,7 +5,6 @@
 //  Klikk på bollen for å bake, og kjøp bakere og ovner som baker for deg.
 //
 
-
 // ---------- Startkode (ikke endre) ----------
 
 let boller = 0;
@@ -28,11 +27,11 @@ function regnPerSekund() {
 // Viser alle tallene på siden. Kall den hver gang et tall endrer seg.
 function oppdaterSkjerm() {
   document.getElementById("antall").textContent = boller + " boller";
-  document.getElementById("perSekund").textContent = regnPerSekund() + " boller per sekund";
+  document.getElementById("perSekund").textContent =
+    regnPerSekund() + " boller per sekund";
   document.getElementById("antallBakere").textContent = bakere;
   document.getElementById("antallOvner").textContent = ovner;
 }
-
 
 // =====================================================
 //  Grunnleggende
@@ -49,8 +48,6 @@ function oppdaterSkjerm() {
 // a) Fjern // foran eksempelet og fyll inn det som mangler.
 //
 // Sjekk: Tallet under bollen øker ved hvert klikk.
-
-
 
 // ---------- Oppgave 2: Kjøp en bakerlærling ----------
 // Eksempel:
@@ -70,9 +67,6 @@ function oppdaterSkjerm() {
 //
 // Sjekk: Med 12 boller kan du kjøpe én baker og har 2 boller igjen.
 
-
-
-
 // ---------- Oppgave 3: Bakerne jobber for deg ----------
 // setInterval kjører koden inni på nytt og på nytt, her hvert sekund (1000 ms).
 //
@@ -87,7 +81,6 @@ function oppdaterSkjerm() {
 //
 // Sjekk: Kjøp en baker og vent. Tallet øker med 1 hvert sekund.
 
-
 // =====================================================
 //  Ekstra
 // =====================================================
@@ -98,9 +91,6 @@ function oppdaterSkjerm() {
 //
 // Sjekk: 2 bakere og 1 ovn gir 7 boller per sekund.
 
-
-
-
 // ---------- Oppgave 5: Meldinger og eget preg ----------
 // Oppgaver:
 // a) Vis en melding ved 20 boller og en annen ved 100 boller.
@@ -108,6 +98,3 @@ function oppdaterSkjerm() {
 //    Hint: if (boller >= 100) { ... } else if (boller >= 20) { ... }
 // b) Gjør spillet til ditt eget: bytt tittel, tekster og farger i
 //    index.html og style.css.
-
-
-

@@ -6,16 +6,15 @@ I denne oppgaven kobler du JavaScript til en nettside. Så langt har koden din k
 
 ## Innhold
 
-Oppgaven er delt inn i to oppgaver: BreiLAN og Bollefabrikken på Breivang VGS. Begge oppgavene inneholder ferdig .html og .css, oppgavene ligger i .js filene i hver mappe. 
+Oppgaven er delt inn i to oppgaver: BreiLAN og Bollefabrikken på Breivang VGS. Begge oppgavene inneholder ferdig .html og .css, oppgavene ligger i .js filene i hver mappe.
 
 - `index.html` – nettsiden. Den er ferdig, og du trenger ikke endre den.
 - `style.css` – utseendet. Det er også ferdig.
 - `oppgaver.js` – her står oppgavene, og her skriver du koden din.
 
-`breilan/` har i tillegg mappen `media/` med logoene. Nettsiden er laget etter [breilan.no](https://breilan.no/). 
+`breilan/` har i tillegg mappen `media/` med logoene. Nettsiden er laget etter [breilan.no](https://breilan.no/).
 
 ## Hendelser du kan lytte etter
-
 
 ```javascript
 element.addEventListener("hendelse", function () {
@@ -23,19 +22,18 @@ element.addEventListener("hendelse", function () {
 });
 ```
 
-| Hendelse | Skjer når … |
-|---|---|
-| `"click"` | noen klikker, eks knapp|
-| `"input"` | teksten i et felt endres, for hver bokstav |
-| `"submit"` | et skjema sendes (husk `event.preventDefault()`) |
-| `"change"` | en verdi er valgt, for eksempel i en nedtrekksliste |
-| `"keydown"` | en tast trykkes ned |
-| `"mouseover"` / `"mouseout"` | musa går inn på / ut av et element |
-| `"dblclick"` | noen dobbeltklikker |
-| `"focus"` / `"blur"` | et felt blir valgt / forlatt |
+| Hendelse                     | Skjer når …                                         |
+| ---------------------------- | --------------------------------------------------- |
+| `"click"`                    | noen klikker, eks knapp                             |
+| `"input"`                    | teksten i et felt endres, for hver bokstav          |
+| `"submit"`                   | et skjema sendes (husk `event.preventDefault()`)    |
+| `"change"`                   | en verdi er valgt, for eksempel i en nedtrekksliste |
+| `"keydown"`                  | en tast trykkes ned                                 |
+| `"mouseover"` / `"mouseout"` | musa går inn på / ut av et element                  |
+| `"dblclick"`                 | noen dobbeltklikker                                 |
+| `"focus"` / `"blur"`         | et felt blir valgt / forlatt                        |
 
 Full liste: [MDN – Event reference](https://developer.mozilla.org/en-US/docs/Web/Events)
-
 
 ## Når du står fast
 
@@ -45,7 +43,7 @@ Full liste: [MDN – Event reference](https://developer.mozilla.org/en-US/docs/W
 4. Les hintet under oppgaven.
 5. Spør sidemannen, og så læreren.
 
-Bruk av KI følger KI-reglementet. Legg også ved hvordan du har brukt KI. 
+Bruk av KI følger KI-reglementet. Legg også ved hvordan du har brukt KI.
 
 ## Refleksjon
 
@@ -66,9 +64,9 @@ Sjekk at `refleksjon.md` er fylt ut, og at alt er pushet før du leverer.
 
 Det som teller mest, er innsats og at du forstår koden du har skrevet.
 
-| Kompetansemål | Lav måloppnåelse | Middels måloppnåelse | Høy måloppnåelse |
-|---|---|---|---|
-| Vurdere fordeler og ulemper ved ulike programmeringsspråk og velge og anvende relevante programmeringsspråk og algoritmer i eget arbeid | Har gjort noen av de grunnleggende oppgavene, med hjelp | Har gjort de grunnleggende oppgavene i begge delene og kan forklare koden sin | Har gjort ekstraoppgavene og kan forklare hvordan delene av koden henger sammen |
-| Vurdere brukergrensesnitt til IT-tjenester og designe tjenester som er tilpasset brukernes behov | Siden og spillet viser tekst og reagerer på klikk | Brukeren får tydelige meldinger, for eksempel ved tomt felt eller for få boller | Har gjort grep som gjør siden lettere å bruke, for eksempel vis/skjul, lys modus eller eget tema |
-| Gjøre rede for hensikten med teknisk dokumentasjon og utarbeide teknisk dokumentasjon for IT-løsninger | `refleksjon.md` er delvis fylt ut | Alle spørsmål i `refleksjon.md` er besvart | Svarene er presise og bruker riktige begreper som DOM, hendelse og funksjon |
-| Beskrive og anvende relevante versjonskontrollsystemer i utviklingsprosjekter | Har lagret koden i et repo på GitHub | Har committet underveis med forståelige meldinger | Har én commit per oppgave med tydelige meldinger |
+| Kompetansemål                                                                                                                           | Lav måloppnåelse                                        | Middels måloppnåelse                                                            | Høy måloppnåelse                                                                                 |
+| --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| Vurdere fordeler og ulemper ved ulike programmeringsspråk og velge og anvende relevante programmeringsspråk og algoritmer i eget arbeid | Har gjort noen av de grunnleggende oppgavene, med hjelp | Har gjort de grunnleggende oppgavene i begge delene og kan forklare koden sin   | Har gjort ekstraoppgavene og kan forklare hvordan delene av koden henger sammen                  |
+| Vurdere brukergrensesnitt til IT-tjenester og designe tjenester som er tilpasset brukernes behov                                        | Siden og spillet viser tekst og reagerer på klikk       | Brukeren får tydelige meldinger, for eksempel ved tomt felt eller for få boller | Har gjort grep som gjør siden lettere å bruke, for eksempel vis/skjul, lys modus eller eget tema |
+| Gjøre rede for hensikten med teknisk dokumentasjon og utarbeide teknisk dokumentasjon for IT-løsninger                                  | `refleksjon.md` er delvis fylt ut                       | Alle spørsmål i `refleksjon.md` er besvart                                      | Svarene er presise og bruker riktige begreper som DOM, hendelse og funksjon                      |
+| Beskrive og anvende relevante versjonskontrollsystemer i utviklingsprosjekter                                                           | Har lagret koden i et repo på GitHub                    | Har committet underveis med forståelige meldinger                               | Har én commit per oppgave med tydelige meldinger                                                 |

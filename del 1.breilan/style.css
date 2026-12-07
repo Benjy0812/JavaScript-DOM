@@ -16,14 +16,27 @@ body {
   min-height: 100vh;
   font-family: var(--font);
   color: var(--tekst);
-  background: linear-gradient(50deg, #141414 0%, #202020 20%, #2e2e2e 40%, #4b4a4a 50%, #2e2e2e 62%, #202020 80%, #141414 100%);
+  background: linear-gradient(
+    50deg,
+    #141414 0%,
+    #202020 20%,
+    #2e2e2e 40%,
+    #4b4a4a 50%,
+    #2e2e2e 62%,
+    #202020 80%,
+    #141414 100%
+  );
   background-size: 220% 100%;
   animation: bakgrunn 18s ease-in-out infinite alternate;
 }
 
 @keyframes bakgrunn {
-  from { background-position: 0% 50%; }
-  to { background-position: 100% 50%; }
+  from {
+    background-position: 0% 50%;
+  }
+  to {
+    background-position: 100% 50%;
+  }
 }
 
 /* ---------- Navigasjon ---------- */
@@ -199,7 +212,14 @@ button {
   padding: 3px;
   border: none;
   border-radius: 6px;
-  background: linear-gradient(90deg, #bd6d2a, #dea15e, #fdf9e1, #dea15e, #bd6d2a);
+  background: linear-gradient(
+    90deg,
+    #bd6d2a,
+    #dea15e,
+    #fdf9e1,
+    #dea15e,
+    #bd6d2a
+  );
   background-size: 200% 100%;
   animation: gull 4s linear infinite;
 }
@@ -215,8 +235,12 @@ button {
 }
 
 @keyframes gull {
-  from { background-position: 0% 0; }
-  to { background-position: 200% 0; }
+  from {
+    background-position: 0% 0;
+  }
+  to {
+    background-position: 200% 0;
+  }
 }
 
 button:focus-visible,
