@@ -241,8 +241,8 @@ spillListe.appendChild(li2); */
 // c) Vis «4 lag er påmeldt» i id="antallLag". Bruk lag.length.
 //
 // Sjekk: Siden viser fem spill, fire lag og «4 lag er påmeldt».
-const lagListe = document.getElementById("lag")
-const antallLag = document.getElementById("antallLag")
+const lagListe = document.getElementById("lag");
+const antallLag = document.getElementById("antallLag");
 
 for (let i = 0; i < spill.length; i++) {
   const li = document.createElement("li");
@@ -256,5 +256,4 @@ for (let i = 0; i < lag.length; i++) {
   lagListe.appendChild(li);
 }
 
-antallLag.textContent = `${lag.length} lag er påmeldt`
-
+antallLag.textContent = `${lag.length} lag er påmeldt`;
