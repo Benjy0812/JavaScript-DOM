@@ -96,6 +96,16 @@ kjopBakerKnapp.addEventListener("click", () => {
 //
 // Sjekk: Kjøp en baker og vent. Tallet øker med 1 hvert sekund.
 
+setInterval(() => {
+  boller = boller + regnPerSekund();
+  oppdaterSkjerm();
+  if (boller >= 100) {
+    melding.textContent = "Du har nåd 100 boller!";
+  } else if (boller >= 20) {
+    melding.textContent = "Du har nåd 20 boller!";
+  }
+}, 1000);
+
 // =====================================================
 //  Ekstra
 // =====================================================
