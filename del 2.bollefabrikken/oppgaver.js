@@ -116,6 +116,16 @@ setInterval(() => {
 //
 // Sjekk: 2 bakere og 1 ovn gir 7 boller per sekund.
 
+kjopOvnKnapp.addEventListener("click", () => {
+  if (boller >= ovnPris) {
+    boller = boller - ovnPris;
+    ovner++;
+    oppdaterSkjerm();
+  } else {
+    melding.textContent = "Du har ikke nok boller.";
+  }
+});
+
 // ---------- Oppgave 5: Meldinger og eget preg ----------
 // Oppgaver:
 // a) Vis en melding ved 20 boller og en annen ved 100 boller.
