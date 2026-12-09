@@ -49,6 +49,11 @@ function oppdaterSkjerm() {
 //
 // Sjekk: Tallet under bollen øker ved hvert klikk.
 
+bolleKnapp.addEventListener("click", () => {
+  boller++;
+  oppdaterSkjerm();
+});
+
 // ---------- Oppgave 2: Kjøp en bakerlærling ----------
 // Eksempel:
 // kjopBakerKnapp.addEventListener("click", function () {
