@@ -113,9 +113,25 @@ infoElement.style.background = "gray";
 // Tips: Lag en liste med farger og en som teller når du går til neste farge.
 // Sjekk: Tittelen bytter farge når du klikker.
 
+const farger = ["magenta", "yellow", "orange", "lime", "red", "cyan"];
 const fargeKnapp = document.getElementById("fargeKnapp");
+let tempNum = -1; // -1 because random number can be 0
+
 fargeKnapp.addEventListener("click", () => {
   console.log("Du klikket på knappen!");
+  let randomNum = Math.floor(Math.random() * farger.length);
+
+  // Creates new number until it doesn't match old
+  while (tempNum === randomNum) {
+    randomNum = Math.floor(Math.random() * farger.length);
+    console.log(`Samme som sist (${tempNum}), lager nytt`);
+  }
+
+  console.log(`Random: ${randomNum}`);
+
+  tempNum = randomNum;
+  console.log(`Temp: ${tempNum}`);
+  tittel.style.color = farger[randomNum];
 });
 
 // ---------- Oppgave 6: Telle klikk ----------
