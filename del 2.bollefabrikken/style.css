@@ -1,6 +1,6 @@
 body {
   font-family: system-ui, sans-serif;
-  background: #1e1b2e;
+  background: #121212;
   color: #f5f0e6;
   margin: 0;
   padding: 2rem;
@@ -56,11 +56,15 @@ main {
   padding: 0.75rem;
   border: none;
   border-radius: 8px;
-  background: #3b355a;
+  background: #1f1f1f;
   color: inherit;
   font-size: 1rem;
   text-align: left;
   cursor: pointer;
+}
+
+.butikk button:hover {
+  background: #2a2a2a;
 }
 
 .butikk button:disabled {
