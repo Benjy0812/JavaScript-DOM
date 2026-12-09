@@ -219,11 +219,11 @@ const spillListe = document.getElementById("spill");
 const li = document.createElement("li");
 const li2 = document.createElement("li");
 
-li.textContent = "Minecraft";
+/* li.textContent = "Minecraft";
 spillListe.appendChild(li);
 
 li2.textContent = "Rocket League";
-spillListe.appendChild(li2);
+spillListe.appendChild(li2); */
 
 // ---------- Oppgave 10: Lister med en løkke ----------
 // Her setter du sammen oppgave 9 og for-løkken. Løkka lager ett <li> per spill.
@@ -241,3 +241,20 @@ spillListe.appendChild(li2);
 // c) Vis «4 lag er påmeldt» i id="antallLag". Bruk lag.length.
 //
 // Sjekk: Siden viser fem spill, fire lag og «4 lag er påmeldt».
+const lagListe = document.getElementById("lag")
+const antallLag = document.getElementById("antallLag")
+
+for (let i = 0; i < spill.length; i++) {
+  const li = document.createElement("li");
+  li.textContent = spill[i];
+  spillListe.appendChild(li);
+}
+
+for (let i = 0; i < lag.length; i++) {
+  const li = document.createElement("li");
+  li.textContent = lag[i];
+  lagListe.appendChild(li);
+}
+
+antallLag.textContent = `${lag.length} lag er påmeldt`
+
