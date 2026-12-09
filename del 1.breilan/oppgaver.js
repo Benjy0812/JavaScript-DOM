@@ -215,6 +215,16 @@ hilsKnapp.addEventListener("click", () => {
 // b) Legg til «Minecraft» i lista, som i eksempelet.
 // c) Legg til «Rocket League» på samme måte.
 
+const spillListe = document.getElementById("spill");
+const li = document.createElement("li");
+const li2 = document.createElement("li");
+
+li.textContent = "Minecraft";
+spillListe.appendChild(li);
+
+li2.textContent = "Rocket League";
+spillListe.appendChild(li2);
+
 // ---------- Oppgave 10: Lister med en løkke ----------
 // Her setter du sammen oppgave 9 og for-løkken. Løkka lager ett <li> per spill.
 //

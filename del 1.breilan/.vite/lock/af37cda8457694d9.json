@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/home/benjy/Projects/JavaScript-DOM/del 1.breilan",
+  "configFile": null,
+  "mode": "development",
+  "pid": 1311889,
+  "startTime": "linux:1796833800:1915518",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
