@@ -100,9 +100,9 @@ setInterval(() => {
   boller = boller + regnPerSekund();
   oppdaterSkjerm();
   if (boller >= 100) {
-    melding.textContent = "Du har nåd 100 boller!";
+    melding.textContent = "Du har nådd 100 boller!";
   } else if (boller >= 20) {
-    melding.textContent = "Du har nåd 20 boller!";
+    melding.textContent = "Du har nådd 20 boller!";
   }
 }, 1000);
 
