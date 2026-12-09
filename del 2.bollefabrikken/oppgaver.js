@@ -72,6 +72,16 @@ bolleKnapp.addEventListener("click", () => {
 //
 // Sjekk: Med 12 boller kan du kjøpe én baker og har 2 boller igjen.
 
+kjopBakerKnapp.addEventListener("click", () => {
+  if (boller >= bakerPris) {
+    boller = boller - bakerPris;
+    bakere++;
+    oppdaterSkjerm();
+  } else {
+    melding.textContent = "Du har ikke nok boller.";
+  }
+});
+
 // ---------- Oppgave 3: Bakerne jobber for deg ----------
 // setInterval kjører koden inni på nytt og på nytt, her hvert sekund (1000 ms).
 //
