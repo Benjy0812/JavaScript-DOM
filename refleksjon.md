@@ -10,11 +10,11 @@ Skriv korte svar under hvert punkt. Én til tre setninger holder.
 
 **Hva er DOM? Forklar med egne ord.**
 
-> _DOM står for Document Object Model. Det er det man ser på nettsiden, og det kan endres uten å røre andre ting på nettsiden._
+> _DOM står for Document Object Model. Det er nettleserens oversikt over alle elementene på nettsiden. Med JavaScript kan man finne et element i DOM-en og endre det uten å røre resten av siden._
 
 **Hvordan vet koden din at en knapp er trykket?**
 
-> _Med en eventlistener for "click", som er lagt til på det spesifikke elementet i DOM-en med id eller class._
+> _Med en eventlistener som lytter etter hendelsen "click". Den er lagt til på det spesifikke elementet i DOM-en med id eller class, og kjører koden inni når knappen blir trykket._
 
 ## Del 2 – Bollefabrikken
 
