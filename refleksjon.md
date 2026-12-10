@@ -6,40 +6,40 @@ Skriv korte svar under hvert punkt. Én til tre setninger holder.
 
 **Hvilke oppgaver ble du ferdig med?**
 
-> _Skriv svaret ditt her._
+> _Alle._
 
 **Hva er DOM? Forklar med egne ord.**
 
-> _Skriv svaret ditt her._
+> _DOM står for Document Object Model. Det er det man ser på nettsiden, og det kan endres uten å røre andre ting på nettsiden._
 
 **Hvordan vet koden din at en knapp er trykket?**
 
-> _Skriv svaret ditt her._
+> _Med en eventlistener for "click", som er lagt til på det spesifikke elementet i DOM-en med id eller class._
 
 ## Del 2 – Bollefabrikken
 
 **Hvilke oppgaver ble du ferdig med?**
 
-> _Skriv svaret ditt her._
+> _Alle._
 
 **Hva gjør `setInterval`?**
 
-> _Skriv svaret ditt her._
+> _Den kjører koden på nytt og på nytt, med en fast tid i ms mellom hver gang._
 
-**Hvorfor er det lurt å ha én funksjon (`oppdaterSkjerm`) som oppdaterer skjermen?**
+**Hvorfor er det lurt å ha en funksjon (`oppdaterSkjerm`) som oppdaterer skjermen?**
 
-> _Skriv svaret ditt her._
+> _Den lar deg oppdatere 10 elementer med en linje i stedet for 10._
 
 ## Til slutt
 
 **Hvilken del av koden er du mest fornøyd med, og hvorfor?**
 
-> _Skriv svaret ditt her._
+> _Oppgave 5 i Del 1. Random kan gi samme tall som forrige gang, så jeg brukte en while-løkke som lager et nytt tall helt til det er forskjellig fra det forrige._
 
 **Hva var vanskeligst, og hvordan løste du det?**
 
-> _Skriv svaret ditt her._
+> _Det var veldig mye tekst å lese i oppgavene, og en del kunne bare kopieres og limes inn. Det var nesten ingenting å løse, og jeg føler at man lærer bedre av å finne ut av ting selv ved å lese docs._
 
 **Hva gjorde du for å gjøre nettsiden eller spillet lett å bruke? (for eksempel tydelige tekster eller meldinger til brukeren)**
 
-> _Skriv svaret ditt her._
+> _Ikke så mye. Oppgaven ba meg endre noe, så jeg endret bakgrunnsfargen, fargen på knappene, tittelen og navnene på tingene, som KI-ovn._
